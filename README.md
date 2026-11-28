@@ -48,11 +48,8 @@ Halo! Saya Ahsani, seorang mahasiswa dari Universitas Gadjah Mada yang suka memb
 
 ## 📫 Hubungi Saya
 
-- 🌐 [Website/Blog](https://yourwebsite.com)
+- 🌐 [Website/Blog](https://ahsaniprojectdev.my.id)
 - 📷 [Instagram](https://instagram.com/ahsanifadhli_official)
 - ✉️ Email: ahsani.fadhli@gmail.com
 
 ---
-
-> “🔥هُزِمَ الأعداء، واهتزت السماء” 🌠
-
