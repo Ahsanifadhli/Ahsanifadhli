@@ -86,7 +86,7 @@ Ekstensi browser ber-AI yang mendeteksi & memblokir konten perjudian online seca
 <sub>JavaScript · TensorFlow.js · Extension API</sub> &nbsp;→&nbsp; [Demo Langsung](https://sejaga-extension-web.vercel.app/) · [Repositori](https://github.com/Ahsanifadhli/SEJAGAExtensionWeb)
 
 `WEB DEVELOPMENT · 2026`
-#### Website PT Hidrosurvey.id
+#### Website PT Hidro Survey Indonesia
 Website perusahaan dibangun end-to-end: dari arsitektur, menerjemahkan desain klien jadi halaman responsif, hingga deployment ke production.<br>
 <sub>Next.js · React · TypeScript · Tailwind</sub> &nbsp;→&nbsp; [Demo Langsung](https://hidrosurvey.id/)
 
